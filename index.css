@@ -642,3 +642,161 @@ body {
     color: #B4C7E7;
     font-size: 15px;
 } 
+.box92 {
+    background-color: white;
+    width: 100%;
+    max-width: 1300px;
+    margin: 70px auto;
+    padding: 0 20px;
+}
+
+.box93 {
+    color: #1B3764;
+    font-size: 38px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.box94 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 28px;
+}
+
+.box95 {
+    width: 23%;
+    text-align: center;
+}
+
+.box96 { 
+    width: 100%;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.box96 img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.box97 {
+    color: #1B3764;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.box98 {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.box99 {
+    width: 23%;
+    text-align: center;
+}
+
+.box100 {
+    width: 100%;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.box100 img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.box101 {
+    color: #1B3764;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.box102 {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.box103 {
+    width: 23%;
+    text-align: center;
+}
+
+.box104 {
+    width: 100%;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.box104 img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.box105 {
+    color: #1B3764;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.box106 {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.box107 {
+    width: 23%;
+    text-align: center;
+}
+
+.box108 {
+    width: 100%;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.box108 img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.box109 {
+    color: #1B3764;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.box110 {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.5;
+}
